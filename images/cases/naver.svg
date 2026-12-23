@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" font-family="Pretendard,Apple SD Gothic Neo,Malgun Gothic,Noto Sans KR,sans-serif" text-anchor="middle">
+<title>네이버 플레이스플러스 연동 흐름</title>
+<defs><marker id="a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L8 4L0 8z" fill="#8FA8FF"/></marker></defs>
+<rect width="480" height="360" fill="#121214"/>
+<rect x="24" y="32" width="200" height="56" rx="6" fill="#1B1B1F" stroke="#3A3A42"/>
+<text x="124.0" y="66.0" font-size="17" font-weight="600" fill="#F2F1EC">네이버 플레이스</text>
+<rect x="256" y="32" width="200" height="56" rx="6" fill="#1B1B1F" stroke="#3A3A42"/>
+<text x="356.0" y="57.0" font-size="17" font-weight="600" fill="#F2F1EC">네이버 로그인</text>
+<text x="356.0" y="77.0" font-size="13" fill="#9C9B94">약관 · 가입</text>
+<rect x="256" y="124" width="200" height="56" rx="6" fill="#1B1B1F" stroke="#3A3A42"/>
+<text x="356.0" y="158.0" font-size="17" font-weight="600" fill="#F2F1EC">병원 선택</text>
+<rect x="24" y="124" width="200" height="56" rx="6" fill="#1B1B1F" stroke="#3A3A42"/>
+<text x="124.0" y="158.0" font-size="17" font-weight="600" fill="#F2F1EC">반려동물 매칭</text>
+<rect x="24" y="216" width="200" height="56" rx="6" fill="#2B5FFF" stroke="#2B5FFF"/>
+<text x="124.0" y="250.0" font-size="17" font-weight="600" fill="#fff">펫수첩 연동 완료</text>
+<path d="M224 60H254" fill="none" stroke="#8FA8FF" stroke-width="1.5"  marker-end="url(#a)"/>
+<path d="M356 88V122" fill="none" stroke="#8FA8FF" stroke-width="1.5"  marker-end="url(#a)"/>
+<path d="M256 152H226" fill="none" stroke="#8FA8FF" stroke-width="1.5"  marker-end="url(#a)"/>
+<path d="M124 180V214" fill="none" stroke="#8FA8FF" stroke-width="1.5"  marker-end="url(#a)"/>
+<rect x="256" y="216" width="200" height="112" rx="6" fill="none" stroke="#5A5A64" stroke-dasharray="5 4"/>
+<text x="356" y="243" font-size="13" fill="#8FA8FF" font-weight="600">실패 경로 폴백</text>
+<text x="356" y="273" font-size="14" fill="#F2F1EC">앱 미설치 → OneLink</text>
+<text x="356" y="301" font-size="14" fill="#F2F1EC">창 닫기 실패 → 고정 URL</text>
+</svg>

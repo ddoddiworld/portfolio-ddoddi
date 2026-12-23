@@ -21,7 +21,7 @@
 
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--ink);color:var(--fg);font-family:var(--body);font-size:16px;line-height:1.7;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body{margin:0;background:var(--ink);color:var(--fg);font-family:var(--body);font-size:16px;line-height:1.7;word-break:keep-all;overflow-wrap:break-word;-webkit-font-smoothing:antialiased;overflow-x:hidden}
 a{color:inherit;text-decoration:none}
 img,video{max-width:100%;display:block}
 button{font:inherit;color:inherit}
@@ -45,8 +45,10 @@ section{padding-block:clamp(5rem,10vw,9rem)}
 .muted{color:var(--muted)}
 
 /* ---------- header ---------- */
-.site-header{position:fixed;inset:env(safe-area-inset-top,0px) 0 auto 0;z-index:50;transition:background .3s,backdrop-filter .3s;padding-top:env(safe-area-inset-top,0px)}
-.site-header.is-solid{background:rgba(10,10,11,.72);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.site-header{position:fixed;inset:env(safe-area-inset-top,0px) 0 auto 0;z-index:50;padding-top:env(safe-area-inset-top,0px)}
+/* blur lives on ::before: backdrop-filter on the header itself would trap the fixed mobile menu inside it */
+.site-header::before{content:"";position:absolute;inset:0;z-index:-1;background:rgba(10,10,11,.72);backdrop-filter:blur(14px);border-bottom:1px solid var(--line);opacity:0;transition:opacity .3s}
+.site-header.is-solid::before{opacity:1}
 .site-header .wrap{display:flex;align-items:center;justify-content:space-between;min-height:72px;gap:1rem}
 .brand{font-family:var(--display);font-weight:800;font-size:1.1rem;letter-spacing:-.02em;text-transform:uppercase;display:flex;align-items:center;gap:.5rem}
 .brand i{width:8px;height:8px;background:var(--accent);border-radius:50%;display:inline-block}
@@ -66,8 +68,9 @@ section{padding-block:clamp(5rem,10vw,9rem)}
 .nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-5px) rotate(-45deg)}
 @media (max-width:900px){
   .nav-toggle{display:block}
-  .gnb{position:fixed;inset:0;background:var(--ink);flex-direction:column;justify-content:center;align-items:flex-start;gap:0;padding:0 var(--gr) 0 var(--gl);transform:translateY(-100%);transition:transform .45s var(--ease);z-index:-1}
-  .gnb.is-open{transform:none}
+  .site-header nav{position:absolute}
+  .gnb{position:fixed;inset:0;background:var(--ink);flex-direction:column;justify-content:center;align-items:flex-start;gap:0;padding:0 var(--gr) 0 var(--gl);transform:translateY(-100%);visibility:hidden;transition:transform .45s var(--ease),visibility .45s;z-index:-1}
+  .gnb.is-open{transform:none;visibility:visible}
   .gnb a{font-size:clamp(2rem,10vw,3.2rem);letter-spacing:-.02em;padding:.35rem 0;color:var(--fg)}
   .gnb a::after{display:none}
   .gnb .pill{border:0;padding:.35rem 0;margin-top:1.5rem;font-size:1rem;letter-spacing:.14em;color:var(--accent-ink)}
@@ -132,7 +135,7 @@ section{padding-block:clamp(5rem,10vw,9rem)}
 .tl-year{font-family:var(--display);font-weight:800;letter-spacing:-.04em;font-size:clamp(3rem,1.5rem + 7vw,7.5rem);line-height:.85;color:var(--fg);display:flex;flex-direction:column;gap:.75rem;opacity:.22;transition:opacity .5s var(--ease)}
 .tl-item.in .tl-year{opacity:1}
 .tl-year small{font-family:var(--mono);font-size:.78rem;letter-spacing:.04em;color:var(--muted);font-weight:400;opacity:1}
-.tl-year .tag{font-family:var(--display);font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--accent-ink);font-weight:600}
+.tl-year .tag{font-family:var(--display);font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--accent-ink);font-weight:600;border:0;padding:0}
 .tl-body{display:flex;flex-direction:column;gap:.9rem;max-width:62ch;min-width:0}
 .tl-body h3{font-size:clamp(1.3rem,1rem + 1.2vw,1.9rem);font-weight:600;letter-spacing:-.02em;line-height:1.25}
 .tl-body p{color:var(--muted)}
@@ -147,11 +150,8 @@ section{padding-block:clamp(5rem,10vw,9rem)}
 .cases{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.5rem}
 .case{position:relative;text-align:left;background:var(--paper-2);border:0;border-radius:4px;padding:0;cursor:pointer;display:flex;flex-direction:column;min-width:0;overflow:hidden;transition:transform .5s var(--ease)}
 .case:hover{transform:translateY(-6px)}
-.case .thumb{aspect-ratio:4/3;max-width:100%;position:relative;overflow:hidden;background:
-  radial-gradient(120% 80% at 10% 0%,rgba(43,95,255,.35),transparent 60%),
-  repeating-linear-gradient(0deg,transparent 0 31px,rgba(10,10,11,.08) 31px 32px),
-  repeating-linear-gradient(90deg,transparent 0 31px,rgba(10,10,11,.08) 31px 32px),var(--paper-2)}
-.case .thumb span{position:absolute;left:1.1rem;bottom:1rem;font-family:var(--mono);font-size:.72rem;color:var(--muted)}
+.case .thumb{aspect-ratio:4/3;max-width:100%;position:relative;overflow:hidden;background:var(--ink-2)}
+.case .thumb img{width:100%;height:100%;object-fit:cover}
 .case .thumb::after{content:"";position:absolute;inset:0;background:var(--accent);transform:translateY(101%);transition:transform .5s var(--ease);opacity:.92}
 .case:hover .thumb::after{transform:none}
 .case .thumb .cta{position:absolute;inset:0;display:grid;place-items:center;color:#fff;font-family:var(--display);font-weight:700;text-transform:uppercase;letter-spacing:.12em;font-size:.85rem;opacity:0;transition:opacity .3s .1s;z-index:1}
@@ -237,7 +237,7 @@ dialog.sheet::backdrop{background:rgba(0,0,0,.7);backdrop-filter:blur(6px)}
 .sheet-head .meta{font-family:var(--mono);font-size:.78rem;color:var(--muted);margin-top:.6rem}
 .close{flex:none;width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:none;cursor:pointer;font-size:1.2rem;line-height:1}
 .close:hover{background:var(--fg);color:var(--ink)}
-.sheet .shot{aspect-ratio:16/7;max-width:100%;border:1px solid var(--line);border-radius:4px;display:grid;place-items:center;color:var(--muted);font-family:var(--mono);font-size:.76rem;background:radial-gradient(100% 100% at 0% 0%,rgba(43,95,255,.35),transparent 60%),var(--ink-3)}
+.sheet .shot{width:100%;height:auto;max-height:360px;object-fit:contain;border:1px solid var(--line);border-radius:4px;background:var(--ink-2)}
 .steps{display:grid;grid-template-columns:120px minmax(0,1fr);gap:1.1rem 1.5rem;margin:0}
 .steps dt{font-family:var(--display);font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;color:var(--accent-ink);padding-top:.25rem}
 .steps dd{margin:0}
