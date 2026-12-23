@@ -235,21 +235,6 @@
       </details>
     </div>
   </section>
-
-  <section class="band-paper comments" id="comments">
-    <div class="wrap">
-      <div class="sec-head"><div><span class="eyebrow">Guestbook</span><h2 class="sec-title">궁금하신 점이 있다면 남겨주세요.</h2></div></div>
-      <form id="commentForm" class="comment-form">
-        <div class="comment-fields"><label>이름<input name="author" maxlength="30" required autocomplete="nickname"></label><label>삭제 비밀번호<input name="password" type="password" minlength="8" maxlength="128" required autocomplete="new-password" placeholder="8자 이상"></label></div>
-        <label>댓글<textarea name="body" rows="3" maxlength="1000" required placeholder="어떤 점이 눈에 들어왔나요?"></textarea></label>
-        <label class="comment-trap" aria-hidden="true">Website<input name="website" tabindex="-1" autocomplete="off"></label>
-        <div class="comment-actions"><span>댓글은 공개됩니다. 삭제할 때 비밀번호가 필요해요.</span><button type="submit">댓글 남기기 ↗</button></div>
-      </form>
-      <p id="commentStatus" role="status" aria-live="polite"></p>
-      <div id="commentList" class="comment-list"></div>
-      <button id="moreComments" hidden>이전 댓글 더 보기</button>
-    </div>
-  </section>
 </main>
 
 <footer class="band-ink">
@@ -366,6 +351,5 @@
 </dialog>
 
 <script src="js/main.js"></script>
-<script src="js/comments.js" defer></script>
 </body>
 </html>

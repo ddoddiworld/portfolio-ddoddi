@@ -9,7 +9,7 @@
 ## 기술 스택
 
 - 화면: HTML, CSS, Vanilla JS (빌드 과정 없음)
-- 방명록 API: Cloudflare Workers, Durable Objects(SQLite)
+- 방명록 API(현재 화면에서는 사용하지 않음): Cloudflare Workers, Durable Objects(SQLite)
 - 배포: `main`에 푸시하면 GitHub Actions가 테스트 후 Cloudflare Workers로 배포
 
 ## 구조
@@ -18,12 +18,14 @@
 |---|---|
 | `index.html` | 메인 페이지와 케이스 스터디 |
 | `css/style.css`, `js/main.js` | 스타일, 메뉴·스크롤·다이얼로그 동작 |
-| `js/comments.js`, `server/worker.js` | 방명록 화면과 API |
+| `server/worker.js` | 방명록 API |
 | `images/cases/` | 케이스 스터디 다이어그램 |
 | `mypage/` | 2022년 퍼블리셔 과정 작업물 |
 | `tests/` | 방명록 API 테스트 |
 
 ## Guestbook
+
+방명록 화면은 제거했고 API와 저장소만 남아 있습니다. 화면 코드는 `v2.0.0` 태그에서 볼 수 있습니다.
 
 댓글은 Cloudflare Durable Objects의 SQLite 저장소에 저장됩니다. 배포 시 `comments-v1` 마이그레이션이 저장소를 생성합니다. 방문자 비밀번호는 개별 salt와 PBKDF2-SHA256(100,000회)으로 해시하며 조회 API에 포함하지 않습니다.
 
