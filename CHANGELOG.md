@@ -8,6 +8,10 @@ git checkout -b restore/v1 v1.0.0   # 그 버전으로 되돌릴 브랜치 만�
 ```
 
 ## [Unreleased]
+### Changed
+- 중복 내용 정리: Journey를 연도별 4개로, 그 외 작업을 4개로 축소, 케이스 스터디 문구 축약
+### Removed
+- 키워드 마키, 숫자 카운터, 중복된 기술 스택 목록과 velog 카드
 
 ## [2.0.0] - 2026-12-23
 ### Fixed
