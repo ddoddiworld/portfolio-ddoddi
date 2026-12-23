@@ -90,7 +90,7 @@ main {
 }
 
 .main {
-    background: url("../images/img_mainVisual.jpg") no-repeat 0 0;
+    background: url("../images/img_mainVisual.webp") no-repeat 0 0;
     height: 937px;
     width: 100%;
     position: relative;
@@ -102,7 +102,7 @@ main {
     position: relative;
     left: 856px;
     top: 316px;
-    background: url("../images/icon_mainVisual.png") no-repeat 0 0;
+    background: url("../images/icon_mainVisual.webp") no-repeat 0 0;
     width: 1026px;
     height: 646px;
 }
@@ -143,7 +143,7 @@ main {
 .consulting p a:after {
     content: "";
     display: inline-block;
-    background: url("../images/icon_btnArrow.png") no-repeat 0 0;
+    background: url("../images/icon_btnArrow.webp") no-repeat 0 0;
     width: 6px;
     height: 11px;
     margin-left: 50px;
@@ -222,7 +222,7 @@ main {
 .test_menu li a:before {
     content: "";
     display: block;
-    background: #f7f7f7 url("../images/icon_diagnosis01.png") no-repeat 50% 50%;
+    background: #f7f7f7 url("../images/icon_diagnosis01.webp") no-repeat 50% 50%;
     width: 41px;
     height: 44px;
     padding: 40px;
@@ -231,64 +231,64 @@ main {
 }
 
 .test_menu li:nth-child(2) a:before {
-    background: #f7f7f7 url("../images/icon_diagnosis02.png") no-repeat 50% 50%;
+    background: #f7f7f7 url("../images/icon_diagnosis02.webp") no-repeat 50% 50%;
 }
 
 .test_menu li:nth-child(3) a:before {
-    background: #f7f7f7 url("../images/icon_diagnosis03.png") no-repeat 50% 50%;
+    background: #f7f7f7 url("../images/icon_diagnosis03.webp") no-repeat 50% 50%;
 }
 
 .test_menu li:nth-child(4) a:before {
-    background: #f7f7f7 url("../images/icon_diagnosis04.png") no-repeat 50% 50%;
+    background: #f7f7f7 url("../images/icon_diagnosis04.webp") no-repeat 50% 50%;
 }
 
 .test_menu li:nth-child(5) a:before {
-    background: #f7f7f7 url("../images/icon_diagnosis05.png") no-repeat 50% 50%;
+    background: #f7f7f7 url("../images/icon_diagnosis05.webp") no-repeat 50% 50%;
 }
 
 .test_menu li:nth-child(6) a:before {
-    background: #f7f7f7 url("../images/icon_diagnosis06.png") no-repeat 50% 50%;
+    background: #f7f7f7 url("../images/icon_diagnosis06.webp") no-repeat 50% 50%;
 }
 
 .test_menu li:nth-child(7) a:before {
-    background: #f7f7f7 url("../images/icon_diagnosis07.png") no-repeat 50% 50%;
+    background: #f7f7f7 url("../images/icon_diagnosis07.webp") no-repeat 50% 50%;
 }
 
 .test_menu li:nth-child(8) a:before {
-    background: #f7f7f7 url("../images/icon_diagnosis08.png") no-repeat 50% 50%;
+    background: #f7f7f7 url("../images/icon_diagnosis08.webp") no-repeat 50% 50%;
 }
 
 .test_menu li a:hover:before {
     box-shadow: 6px 8px 27px rgb(41 63 58 / 38%);
-    background: #293f3a url("../images/icon_diagnosis01-w.png") no-repeat 50% 50%;
+    background: #293f3a url("../images/icon_diagnosis01-w.webp") no-repeat 50% 50%;
 }
 
 .test_menu li:nth-child(2) a:hover:before {
-    background: #293f3a url("../images/icon_diagnosis02-w.png") no-repeat 50% 50%;
+    background: #293f3a url("../images/icon_diagnosis02-w.webp") no-repeat 50% 50%;
 }
 
 .test_menu li:nth-child(3) a:hover:before {
-    background: #293f3a url("../images/icon_diagnosis03-w.png") no-repeat 50% 50%;
+    background: #293f3a url("../images/icon_diagnosis03-w.webp") no-repeat 50% 50%;
 }
 
 .test_menu li:nth-child(4) a:hover:before {
-    background: #293f3a url("../images/icon_diagnosis04-w.png") no-repeat 50% 50%;
+    background: #293f3a url("../images/icon_diagnosis04-w.webp") no-repeat 50% 50%;
 }
 
 .test_menu li:nth-child(5) a:hover:before {
-    background: #293f3a url("../images/icon_diagnosis05-w.png") no-repeat 50% 50%;
+    background: #293f3a url("../images/icon_diagnosis05-w.webp") no-repeat 50% 50%;
 }
 
 .test_menu li:nth-child(6) a:hover:before {
-    background: #293f3a url("../images/icon_diagnosis06-w.png") no-repeat 50% 50%;
+    background: #293f3a url("../images/icon_diagnosis06-w.webp") no-repeat 50% 50%;
 }
 
 .test_menu li:nth-child(7) a:hover:before {
-    background: #293f3a url("../images/icon_diagnosis07-w.png") no-repeat 50% 50%;
+    background: #293f3a url("../images/icon_diagnosis07-w.webp") no-repeat 50% 50%;
 }
 
 .test_menu li:nth-child(8) a:hover:before {
-    background: #293f3a url("../images/icon_diagnosis08-w.png") no-repeat 50% 50%;
+    background: #293f3a url("../images/icon_diagnosis08-w.webp") no-repeat 50% 50%;
 }
 
 .test_menu li span {
@@ -421,7 +421,7 @@ main {
 }
 
 .info {
-    background: url("../images/img_info.jpg") no-repeat 0 0 /cover;
+    background: url("../images/img_info.webp") no-repeat 0 0 /cover;
     width: 480px;
     height: 254px;
     color: #fff;
@@ -526,7 +526,7 @@ main {
     top: 50%;
     right: 236px;
     transform: translateY(-50%);
-    background: url("../images/icon_arrow3.png") no-repeat 0 0;
+    background: url("../images/icon_arrow3.webp") no-repeat 0 0;
     width: 6px;
     height: 9px;
 }
@@ -536,7 +536,7 @@ main {
     position: absolute;
     top: 25px;
     right: 23px;
-    background: url("../images/icon_naver.png") no-repeat 0 0;
+    background: url("../images/icon_naver.webp") no-repeat 0 0;
     width: 25px;
     height: 25px;
 }
@@ -565,43 +565,43 @@ main {
 }
 
 .utilTab li:nth-child(1) a {
-    background: #fff url("../images/icon_sideNav1.png") no-repeat 50% 50%;
+    background: #fff url("../images/icon_sideNav1.webp") no-repeat 50% 50%;
 }
 
 .utilTab li:nth-child(2) a {
-    background: #fff url("../images/icon_sideNav2.png") no-repeat 50% 50%;
+    background: #fff url("../images/icon_sideNav2.webp") no-repeat 50% 50%;
 }
 
 .utilTab li:nth-child(3) a {
-    background: #fff url("../images/icon_sideNav3.png") no-repeat 50% 50%;
+    background: #fff url("../images/icon_sideNav3.webp") no-repeat 50% 50%;
 }
 
 .utilTab li:nth-child(4) a {
-    background: #fff url("../images/icon_sideNav4.png") no-repeat 50% 50%;
+    background: #fff url("../images/icon_sideNav4.webp") no-repeat 50% 50%;
 }
 
 .utilTab li:nth-child(5) a {
-    background: #fff url("../images/icon_naver.png") no-repeat 50% 50%;
+    background: #fff url("../images/icon_naver.webp") no-repeat 50% 50%;
 }
 
 .utilTab li:nth-child(1) a:hover {
-    background: #978269 url("../images/icon_sideNav1-w.png") no-repeat 50% 50%;
+    background: #978269 url("../images/icon_sideNav1-w.webp") no-repeat 50% 50%;
 }
 
 .utilTab li:nth-child(2) a:hover {
-    background: #978269 url("../images/icon_sideNav2-w.png") no-repeat 50% 50%;
+    background: #978269 url("../images/icon_sideNav2-w.webp") no-repeat 50% 50%;
 }
 
 .utilTab li:nth-child(3) a:hover {
-    background: #978269 url("../images/icon_sideNav3-w.png") no-repeat 50% 50%;
+    background: #978269 url("../images/icon_sideNav3-w.webp") no-repeat 50% 50%;
 }
 
 .utilTab li:nth-child(4) a:hover {
-    background: #978269 url("../images/icon_sideNav4-w.png") no-repeat 50% 50%;
+    background: #978269 url("../images/icon_sideNav4-w.webp") no-repeat 50% 50%;
 }
 
 .utilTab li:nth-child(5) a:hover {
-    background: #978269 url("../images/icon_naver-w.png") no-repeat 50% 50%;
+    background: #978269 url("../images/icon_naver-w.webp") no-repeat 50% 50%;
 }
 
 

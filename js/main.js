@@ -78,32 +78,6 @@
     tlProgress();
   }
 
-  /* counters */
-  var counters = $$('[data-count]');
-  var runCounter = function (el) {
-    var target = parseFloat(el.getAttribute('data-count'));
-    var decimals = (el.getAttribute('data-count').split('.')[1] || '').length;
-    var dur = 1400, start = null;
-    var fmt = function (v) { return v.toFixed(decimals).replace(/\B(?=(\d{3})+(?!\d))/g, ','); };
-    if (reduce) { el.textContent = fmt(target); return; }
-    var step = function (ts) {
-      if (!start) start = ts;
-      var t = Math.min(1, (ts - start) / dur);
-      var eased = 1 - Math.pow(1 - t, 3);
-      el.textContent = fmt(target * eased);
-      if (t < 1) requestAnimationFrame(step);
-    };
-    requestAnimationFrame(step);
-  };
-  if (hasIO) {
-    var cIO = new IntersectionObserver(function (entries) {
-      entries.forEach(function (en) { if (en.isIntersecting) { runCounter(en.target); cIO.unobserve(en.target); } });
-    }, { threshold: 0.5 });
-    counters.forEach(function (el) { cIO.observe(el); });
-  } else {
-    counters.forEach(runCounter);
-  }
-
   /* case dialogs */
   $$('[data-open]').forEach(function (btn) {
     btn.addEventListener('click', function () {
