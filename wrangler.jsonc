@@ -1,27 +1,21 @@
 {
   "name": "portfolio-ddoddi",
-  "main": "server/worker.js",
   "compatibility_date": "2026-05-15",
   "account_id": "0f6ea18eb346d60277312651cd01566a",
   "assets": {
-    "directory": ".",
-    "binding": "ASSETS",
-    "run_worker_first": [
-      "/api/*"
-    ]
+    "directory": "."
   },
-  "durable_objects": {
-    "bindings": [
-      {
-        "name": "COMMENTS",
-        "class_name": "Comments"
-      }
-    ]
-  },
+  // 방명록 저장소 생성 후 삭제 이력. 이미 배포된 Worker의 상태와 맞아야 하므로 지우지 않는다.
   "migrations": [
     {
       "tag": "comments-v1",
       "new_sqlite_classes": [
+        "Comments"
+      ]
+    },
+    {
+      "tag": "comments-v2",
+      "deleted_classes": [
         "Comments"
       ]
     }
